@@ -1,0 +1,75 @@
+.gitignore
+.pre-commit-config.yaml
+COMMITS.txt
+Dockerfile
+Makefile
+README.md
+ci/
+  python.yml
+environment.yml
+notebooks/
+  legacy/
+    01_eda_reyhan.ipynb
+    README.md
+    REPORT.md
+    __init__.py
+    api.py
+    app.py
+    build_features.py
+    ci.yml
+    config.py
+    conformal.py
+    default.yaml
+    docker-compose.yml
+    eval.py
+    features.py
+    fetch_era5.py
+    fetch_nsrdb.py
+    mendeley_ingest.py
+    meteorology.py
+    metrics.py
+    models.py
+    plots.py
+    seed.py
+    sota_models.py
+    test_api.py
+    test_baseline.py
+    test_pvlib_features.py
+    train.py
+    train_mlflow.py
+pyproject.toml
+scripts/
+  backtest.py
+  optuna_backtest_tune.py
+  optuna_tune.py
+  predict.py
+  prepare_weather.py
+  train.py
+  weights_search.py
+serve/
+  README.md
+  app.py
+src/
+  energy_forecasting/
+    __init__.py
+    calibration/
+      __init__.py
+      conformal.py
+    models/
+      __init__.py
+      ensemble.py
+      gbm.py
+      neural.py
+      registry.py
+    utils/
+      __init__.py
+      data.py
+      features.py
+      logging.py
+      metrics.py
+      prob.py
+tests/
+  test_api.py
+  test_features.py
+  test_neural_wrapper.py
+  test_smoke.py

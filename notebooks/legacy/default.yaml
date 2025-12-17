@@ -1,0 +1,15 @@
+seed: 13
+data:
+  train_csv: data/processed/train.csv
+  test_csv: data/processed/test.csv
+  timestamp_col: timestamp
+  site_col: site_id
+  target_col: power
+  freq: '1H'
+eval:
+  rolling:
+    folds: 4
+    horizon: 24
+    step: 24
+api:
+  default_horizon: 24

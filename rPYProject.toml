@@ -1,0 +1,31 @@
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "calibrated-pv-forecasting"
+version = "0.1.0"
+description = "PV forecasting with NeuralForecast, LightGBM quantiles, and split-conformal calibration."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "numpy>=1.23",
+  "pandas>=2.0",
+  "scikit-learn>=1.2",
+  "matplotlib>=3.6",
+  "fastapi>=0.110",
+  "uvicorn>=0.22",
+  "lightgbm>=4.0",
+  "optuna>=3.0",
+  "mlflow>=2.0",
+  "pvlib>=0.10",
+  # neuralforecast + torch are optional to keep install light; see README
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["src*"]
+
+[tool.setuptools.package-data]
+"src.energy_forecasting" = ["**/*.yaml", "**/*.json"]

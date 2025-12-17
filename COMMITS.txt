@@ -1,0 +1,8 @@
+1. chore(repo): initialize SOTA-ready solar PV forecasting structure
+2. feat(models): add LightGBM + neuralforecast wrappers (NHITS/NBEATS/PatchTST stubs)
+3. feat(calibration): add simple conformal placeholder and interval evaluation
+4. feat(scripts): train/backtest/predict CLIs with rolling-origin windows
+5. feat(features): pvlib-based solar geometry prep script
+6. ci: add GitHub Actions smoke test
+7. style: add pre-commit (black, isort, flake8)
+8. docs: write practical README (EN + short TR)

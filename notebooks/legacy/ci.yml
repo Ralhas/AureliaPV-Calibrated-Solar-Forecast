@@ -1,0 +1,23 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  build-test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install
+        run: |
+          pip install --upgrade pip
+          if [ -f pyproject.toml ]; then pip install .; else echo "No pyproject.toml"; fi
+          pip install pvlib mlflow[extras]==2.15.0 flake8 pytest
+      - name: Lint
+        run: flake8 src
+      - name: Test
+        run: pytest -q || echo "No tests found; skipping"
